@@ -35,7 +35,7 @@ export default function Home() {
             <div className="flex items-center justify-center w-12 h-12 rounded-full border-2 border-white/80 text-white shadow-lg group-hover:scale-105 transition-transform backdrop-blur-md">
               <svg className="w-6 h-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8" /></svg>
             </div>
-            <div className="text-xl sm:text-3xl font-black tracking-widest text-white uppercase drop-shadow-md block">
+            <div className="text-lg sm:text-3xl font-black tracking-wider sm:tracking-widest text-white uppercase drop-shadow-md block leading-tight">
               Indias Travel Shop
             </div>
           </Link>
@@ -47,7 +47,7 @@ export default function Home() {
             </Link>
             <a href="#contact" className="text-sm font-semibold hover:text-white transition-colors uppercase tracking-wider">Contact</a>
           </nav>
-          <a href="tel:+919059819698" className="px-4 py-2 sm:px-6 sm:py-3 bg-white text-black font-bold rounded-full hover:bg-neutral-200 transition-all shadow-xl hover:scale-105 uppercase tracking-wider text-xs sm:text-sm whitespace-nowrap">
+          <a href="tel:+919059819698" className="px-5 py-2.5 sm:px-6 sm:py-3 bg-white text-black font-bold rounded-full hover:bg-neutral-200 transition-all shadow-xl hover:scale-105 uppercase tracking-wider text-xs sm:text-sm whitespace-nowrap">
             <span className="hidden sm:inline">Call Us Now</span>
             <span className="sm:hidden">Call</span>
           </a>
@@ -74,17 +74,17 @@ export default function Home() {
         <div className="absolute inset-0 bg-gradient-to-r from-black/60 via-black/30 to-transparent z-10" />
         
         <div className="container relative z-20 mx-auto px-4 text-center md:text-left">
-          <h1 className="text-4xl sm:text-5xl md:text-7xl lg:text-8xl font-extrabold text-white tracking-tight mb-6 leading-tight max-w-4xl drop-shadow-lg">
+          <h1 className="text-5xl sm:text-6xl md:text-7xl lg:text-8xl font-extrabold text-white tracking-tight mb-4 sm:mb-6 leading-tight max-w-4xl drop-shadow-lg">
             Travel—<br/> <span className="text-transparent bg-clip-text bg-gradient-to-r from-blue-300 to-cyan-200 drop-shadow-sm">Beyond the Itinerary</span>
           </h1>
           <p className="text-lg md:text-2xl text-white mb-10 max-w-2xl font-medium drop-shadow-xl">
             We craft getaways that allow you to experience your dream destinations on a personal level. Based in India, serving the world.
           </p>
-          <div className="flex flex-col sm:flex-row gap-4 md:justify-start justify-center">
-            <a href="#destinations" className="px-8 py-4 bg-white text-blue-900 font-semibold rounded-full hover:bg-neutral-100 transition-all transform hover:scale-105 text-lg text-center shadow-xl">
+          <div className="flex flex-col sm:flex-row gap-4 md:justify-start justify-center items-center sm:items-stretch">
+            <a href="#destinations" className="w-full sm:w-auto px-6 py-3 sm:px-8 sm:py-4 bg-white text-blue-900 font-semibold rounded-full hover:bg-neutral-100 transition-all transform hover:scale-105 text-base sm:text-lg text-center shadow-xl">
               Explore Destinations
             </a>
-            <Link href="/ai-trip-analyser" className="px-8 py-4 bg-purple-600/90 backdrop-blur-md border border-purple-400 text-white font-semibold rounded-full hover:bg-purple-600 transition-all transform hover:scale-105 text-lg text-center shadow-xl shadow-purple-900/30">
+            <Link href="/ai-trip-analyser" className="w-full sm:w-auto px-6 py-3 sm:px-8 sm:py-4 bg-purple-600/90 backdrop-blur-md border border-purple-400 text-white font-semibold rounded-full hover:bg-purple-600 transition-all transform hover:scale-105 text-base sm:text-lg flex justify-center items-center shadow-xl shadow-purple-900/30">
               ✨ Try AI Trip Analyser
             </Link>
           </div>
@@ -146,8 +146,8 @@ export default function Home() {
         <div className="container mx-auto px-4">
           <div className="flex flex-col lg:flex-row items-center gap-20">
             <div className="lg:w-1/2">
-              <h2 className="text-4xl md:text-5xl font-bold mb-8 tracking-tight">Why Choose Indias Travel Shop?</h2>
-              <p className="text-xl text-neutral-600 dark:text-neutral-400 mb-10 font-light leading-relaxed">
+              <h2 className="text-3xl md:text-5xl font-bold mb-6 md:mb-8 tracking-tight">Why Choose Indias Travel Shop?</h2>
+              <p className="text-lg md:text-xl text-neutral-600 dark:text-neutral-400 mb-8 md:mb-10 font-light leading-relaxed">
                 We believe travel is more than just ticking boxes on an itinerary. It&apos;s about creating memories that last a lifetime. Our expert advisors carefully curate every detail of your journey.
               </p>
               <ul className="space-y-8">
@@ -191,15 +191,15 @@ export default function Home() {
         <div className="absolute inset-0 opacity-20 bg-[url('/images/singapore.png')] bg-cover bg-center mix-blend-overlay" />
         <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent" />
         <div className="container relative z-10 mx-auto px-4 text-center">
-          <h2 className="text-5xl md:text-6xl font-extrabold text-white mb-8 tracking-tight drop-shadow-lg">Ready for your next adventure?</h2>
-          <p className="text-2xl text-blue-100 mb-12 max-w-3xl mx-auto font-light drop-shadow">
+          <h2 className="text-4xl md:text-6xl font-extrabold text-white mb-6 md:mb-8 tracking-tight drop-shadow-lg">Ready for your next adventure?</h2>
+          <p className="text-xl md:text-2xl text-blue-100 mb-10 md:mb-12 max-w-3xl mx-auto font-light drop-shadow px-4">
             Contact Indias Travel Shop today and let us plan the perfect getaway for you.
           </p>
-          <div className="inline-flex flex-col sm:flex-row items-center justify-center gap-6 w-full">
-            <a href="tel:+919059819698" className="px-12 py-6 bg-white text-blue-600 font-bold rounded-full hover:bg-neutral-100 transition-all transform hover:scale-105 text-xl shadow-2xl shadow-black/20 w-full sm:w-auto">
+          <div className="inline-flex flex-col sm:flex-row items-stretch justify-center gap-4 sm:gap-6 w-full max-w-2xl mx-auto px-4 sm:px-0">
+            <a href="tel:+919059819698" className="px-6 py-4 sm:px-12 sm:py-6 bg-white text-blue-600 font-bold rounded-full hover:bg-neutral-100 transition-all transform hover:scale-105 text-lg sm:text-xl shadow-2xl shadow-black/20 w-full flex items-center justify-center">
               Call +91 90598 19698
             </a>
-            <Link href="/ai-trip-analyser" className="px-12 py-6 bg-purple-600 text-white font-bold rounded-full hover:bg-purple-700 transition-all transform hover:scale-105 text-xl shadow-2xl shadow-purple-900/40 w-full sm:w-auto flex items-center justify-center gap-2 border border-purple-400">
+            <Link href="/ai-trip-analyser" className="px-6 py-4 sm:px-12 sm:py-6 bg-purple-600 text-white font-bold rounded-full hover:bg-purple-700 transition-all transform hover:scale-105 text-lg sm:text-xl shadow-2xl shadow-purple-900/40 w-full flex items-center justify-center gap-2 border border-purple-400">
               ✨ Try AI Trip Analyser
             </Link>
           </div>
